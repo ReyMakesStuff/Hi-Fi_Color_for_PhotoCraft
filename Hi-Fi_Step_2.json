@@ -1,0 +1,12 @@
+[
+  ["channel.target", {"channel": "composite"}],
+  ["layer.select", {"name": "Background"}],
+  ["select.loadSelection", {"channel": "Line-Art", "invert": true, "operation": "new"}],
+  ["layer.new.layer", {"name": "Line-Art", "mode": "Normal"}],
+  ["tools.defaultColors", {}],
+  ["edit.fill", {"contents": "foreground", "mode": "normal", "opacity": 100}],
+  ["layer.setProps", {"locks": {"transparency": true}}],
+  ["select.deselect", {}],
+  ["layer.new.layer", {"name": "Special Effects", "mode": "Screen", "fillNeutral": true}],
+  ["layer.select", {"name": "Background"}]
+]

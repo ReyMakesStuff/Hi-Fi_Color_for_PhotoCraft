@@ -1,0 +1,19 @@
+[
+  ["channel.target", {"channel": "composite"}],
+  ["layer.select", {"name": "Background"}],
+  ["image.imageSize", {"resolution": 300, "keepPrintSize": true, "scaleStyles": true, "resample": "nearest"}],
+  ["tools.defaultColors", {}],
+  ["select.all", {}],
+  ["edit.cut", {}],
+  ["image.mode.grayscale", {}],
+  ["image.mode.rgb", {}],
+  ["channel.new", {"name": "Line-Art", "fill": "black", "color": "#000000", "opacity": 100, "indicates": "masked"}],
+  ["channel.target", {"channel": "Line-Art"}],
+  ["select.all", {}],
+  ["edit.paste", {}],
+  ["select.deselect", {}],
+  ["channel.new", {"name": "Flats", "fill": "black", "color": "#000000", "opacity": 100, "indicates": "masked"}],
+  ["channel.target", {"channel": "composite"}],
+  ["channel.setVisible", {"channel": "Line-Art", "visible": false}],
+  ["channel.setVisible", {"channel": "Flats", "visible": false}]
+]
